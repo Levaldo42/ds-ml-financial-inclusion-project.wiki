@@ -1,1 +1,3 @@
-Welcome to the ds-ml-financial-inclusion-project wiki!
+Welcome to the financial inclusion wiki!
+
+This project ...
